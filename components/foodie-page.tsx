@@ -71,7 +71,7 @@ function Header(props: { navOpen: boolean; setNavOpen: (value: boolean | ((curre
       <header className={`header${props.headerActive ? ' active' : ''}`} data-header>
         <div className="container">
           <h1>
-            <a href="#top" className="logo">Foodie<span className="span">.</span></a>
+            <a href="#top" className="logo">Akash restaurant<span className="span">.</span></a>
           </h1>
 
           <nav className={`navbar${props.navOpen ? ' active' : ''}`} data-navbar>
